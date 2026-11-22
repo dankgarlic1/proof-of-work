@@ -2,12 +2,14 @@
 
 My open-source contributions to public organizations.
 
-**Total PRs**: 42 | **Merged PRs**: 31
+**Total PRs**: 44 | **Merged PRs**: 33
 
 ## Organization: frappe
 | Repository | PR Title | Status | Created At | Merged At | Link |
 |------------|----------|--------|------------|-----------|------|
-| frappe | fix(perms)!: add back a removed rule with the same defaults as a new rule | Open | 2026-11-13 | None | [PR #47360](https://github.com/frappe/frappe/pull/47360) |
+| frappe | fix(rate-limiting): declare HTTP methods and rate limits on every guest endpoint | Merged | 2026-11-19 | 2026-11-20 | [PR #47976](https://github.com/frappe/frappe/pull/47976) |
+| frappe | fix(role): keep other roles' access when replicating a role | Merged | 2026-11-16 | 2026-11-16 | [PR #47643](https://github.com/frappe/frappe/pull/47643) |
+| frappe | fix(perms)!: add back a removed rule with the same defaults as a new rule | Closed | 2026-11-13 | None | [PR #47360](https://github.com/frappe/frappe/pull/47360) |
 | frappe | fix(tests): delete blog posts left behind by if_owner permission tests | Merged | 2026-11-13 | 2026-11-13 | [PR #47356](https://github.com/frappe/frappe/pull/47356) |
 | frappe | test(uninstall): retry a failed uninstall without --force | Merged | 2026-10-30 | 2026-10-30 | [PR #45933](https://github.com/frappe/frappe/pull/45933) |
 | frappe | fix(build): keep the caller's Node heap limit | Merged | 2026-10-29 | 2026-10-30 | [PR #45777](https://github.com/frappe/frappe/pull/45777) |
