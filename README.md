@@ -2,11 +2,14 @@
 
 My open-source contributions to public organizations.
 
-**Total PRs**: 44 | **Merged PRs**: 33
+**Total PRs**: 47 | **Merged PRs**: 36
 
 ## Organization: frappe
 | Repository | PR Title | Status | Created At | Merged At | Link |
 |------------|----------|--------|------------|-----------|------|
+| hrms | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-26 | 2026-11-27 | [PR #5721](https://github.com/frappe/hrms/pull/5721) |
+| helpdesk | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-26 | 2026-11-26 | [PR #4128](https://github.com/frappe/helpdesk/pull/4128) |
+| erpnext | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-26 | 2026-11-26 | [PR #69686](https://github.com/frappe/erpnext/pull/69686) |
 | frappe | fix(rate-limiting): declare HTTP methods and rate limits on every guest endpoint | Merged | 2026-11-19 | 2026-11-20 | [PR #47976](https://github.com/frappe/frappe/pull/47976) |
 | frappe | fix(role): keep other roles' access when replicating a role | Merged | 2026-11-16 | 2026-11-16 | [PR #47643](https://github.com/frappe/frappe/pull/47643) |
 | frappe | fix(perms)!: add back a removed rule with the same defaults as a new rule | Closed | 2026-11-13 | None | [PR #47360](https://github.com/frappe/frappe/pull/47360) |
