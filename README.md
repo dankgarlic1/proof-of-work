@@ -2,11 +2,18 @@
 
 My open-source contributions to public organizations.
 
-**Total PRs**: 47 | **Merged PRs**: 36
+**Total PRs**: 54 | **Merged PRs**: 41
 
 ## Organization: frappe
 | Repository | PR Title | Status | Created At | Merged At | Link |
 |------------|----------|--------|------------|-----------|------|
+| frappe | Feature/sync standard perms to custom perms | Open | 2026-12-01 | None | [PR #48747](https://github.com/frappe/frappe/pull/48747) |
+| frappe | fix(rate_limiter): send Retry-After when a rate limited endpoint refuses | Merged | 2026-12-01 | 2026-12-01 | [PR #48733](https://github.com/frappe/frappe/pull/48733) |
+| raven | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-30 | 2026-11-30 | [PR #2408](https://github.com/frappe/raven/pull/2408) |
+| central | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-29 | 2026-11-30 | [PR #912](https://github.com/frappe/central/pull/912) |
+| suite | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-29 | 2026-12-01 | [PR #1388](https://github.com/frappe/suite/pull/1388) |
+| insights | fix(guest): declare HTTP methods and rate limits on guest endpoints | Open | 2026-11-29 | None | [PR #1638](https://github.com/frappe/insights/pull/1638) |
+| builder | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-29 | 2026-11-30 | [PR #1139](https://github.com/frappe/builder/pull/1139) |
 | hrms | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-26 | 2026-11-27 | [PR #5721](https://github.com/frappe/hrms/pull/5721) |
 | helpdesk | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-26 | 2026-11-26 | [PR #4128](https://github.com/frappe/helpdesk/pull/4128) |
 | erpnext | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-26 | 2026-11-26 | [PR #69686](https://github.com/frappe/erpnext/pull/69686) |
