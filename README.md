@@ -2,13 +2,21 @@
 
 My open-source contributions to public organizations.
 
-**Total PRs**: 55 | **Merged PRs**: 43
+**Total PRs**: 63 | **Merged PRs**: 50
 
 ## Organization: frappe
 | Repository | PR Title | Status | Created At | Merged At | Link |
 |------------|----------|--------|------------|-----------|------|
+| suite | fix(guest): declare rate_limit=None on guest endpoints without a fixed limit | Merged | 2026-12-11 | 2026-12-11 | [PR #1795](https://github.com/frappe/suite/pull/1795) |
+| frappe | feat(rate-limiting): accept rate_limit=None on frappe.whitelist | Merged | 2026-12-11 | 2026-12-11 | [PR #49309](https://github.com/frappe/frappe/pull/49309) |
+| frappe | feat(rate-limiting)!: require guest endpoints to declare methods and rate limit | Open | 2026-12-11 | None | [PR #49308](https://github.com/frappe/frappe/pull/49308) |
+| frappe | fix(uninstall-app): uninstall an app removed from the bench, and stop caching apps.txt | Merged | 2026-12-07 | 2026-12-07 | [PR #49032](https://github.com/frappe/frappe/pull/49032) |
+| erpnext | chore(hooks): remove get_help_messages and bot_parsers | Merged | 2026-12-07 | 2026-12-07 | [PR #71089](https://github.com/frappe/erpnext/pull/71089) |
+| frappe | chore(hooks): remove otp_methods, which was never read | Merged | 2026-12-07 | 2026-12-07 | [PR #49031](https://github.com/frappe/frappe/pull/49031) |
+| frappe | perf(flow): start the flow server on its first connection and stop it… | Merged | 2026-12-06 | 2026-12-06 | [PR #49017](https://github.com/frappe/frappe/pull/49017) |
+| pilot | fix(oom-score): congigure mariadb oomscore | Open | 2026-12-06 | None | [PR #993](https://github.com/frappe/pilot/pull/993) |
 | frappe | perf: import safe_exec, print and CLI code only where it is used | Merged | 2026-12-04 | 2026-12-04 | [PR #48936](https://github.com/frappe/frappe/pull/48936) |
-| frappe | Feature/sync standard perms to custom perms | Open | 2026-12-01 | None | [PR #48747](https://github.com/frappe/frappe/pull/48747) |
+| frappe | feat(perms): sync standard permission changes to customized sites | Merged | 2026-12-01 | 2026-12-06 | [PR #48747](https://github.com/frappe/frappe/pull/48747) |
 | frappe | fix(rate_limiter): send Retry-After when a rate limited endpoint refuses | Merged | 2026-12-01 | 2026-12-01 | [PR #48733](https://github.com/frappe/frappe/pull/48733) |
 | raven | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-30 | 2026-11-30 | [PR #2408](https://github.com/frappe/raven/pull/2408) |
 | central | fix(guest): declare HTTP methods and rate limits on guest endpoints | Merged | 2026-11-29 | 2026-11-30 | [PR #912](https://github.com/frappe/central/pull/912) |
