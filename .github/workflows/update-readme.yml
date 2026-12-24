@@ -24,8 +24,8 @@ jobs:
         run: python update_readme.py
       - name: Commit changes
         run: |
-          git config user.name "GitHub Action"
-          git config user.email "action@github.com"
+          git config user.name "Harshit Raizada"
+          git config user.email "112213410+dankgarlic1@users.noreply.github.com"
           git add README.md
           git diff --staged --quiet || git commit -m "Update README with latest PRs"
           git push https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git HEAD:${{ github.ref_name }}
