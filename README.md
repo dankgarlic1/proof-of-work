@@ -2,18 +2,20 @@
 
 My open-source contributions to public organizations.
 
-**Total PRs**: 77 | **Merged PRs**: 63
+**Total PRs**: 79 | **Merged PRs**: 67
 
 ## Organization: frappe
 | Repository | PR Title | Status | Created At | Merged At | Link |
 |------------|----------|--------|------------|-----------|------|
+| builder | fix(guest): keep the clone callback loading on Frappe before v15.131 and v16.66 | Merged | 2026-12-21 | 2026-12-23 | [PR #1247](https://github.com/frappe/builder/pull/1247) |
+| whatsapp | fix(guest): keep the Meta webhook loading on Frappe before v16.66 | Merged | 2026-12-21 | 2026-12-22 | [PR #120](https://github.com/frappe/whatsapp/pull/120) |
 | frappe | fix(perms): label the DocPerm sync checkbox 'Sync on Migrate' | Merged | 2026-12-16 | 2026-12-16 | [PR #49556](https://github.com/frappe/frappe/pull/49556) |
 | frappe | fix(web-form): keep the site's published setting on app updates | Merged | 2026-12-16 | 2026-12-16 | [PR #49518](https://github.com/frappe/frappe/pull/49518) |
 | frappe | refactor(module-map): remove the in_migrate check that init never sees | Merged | 2026-12-16 | 2026-12-16 | [PR #49516](https://github.com/frappe/frappe/pull/49516) |
 | gameplan | fix(guest): declare methods and rate_limit=None on guest endpoints | Merged | 2026-12-15 | 2026-12-16 | [PR #693](https://github.com/frappe/gameplan/pull/693) |
 | frappe | fix(uninstall-app): uninstall an app removed from the bench | Merged | 2026-12-15 | 2026-12-15 | [PR #49510](https://github.com/frappe/frappe/pull/49510) |
 | frappe | fix(uninstall-app): uninstall an app removed from the bench, and stop caching apps.txt (backport #49032) | Merged | 2026-12-15 | 2026-12-15 | [PR #49509](https://github.com/frappe/frappe/pull/49509) |
-| insights | fix(guest): keep the read_rate_limit mark and exempt two boot reads | Open | 2026-12-15 | None | [PR #1685](https://github.com/frappe/insights/pull/1685) |
+| insights | fix(guest): keep the read_rate_limit mark and exempt two boot reads | Merged | 2026-12-15 | 2026-12-21 | [PR #1685](https://github.com/frappe/insights/pull/1685) |
 | payments | fix(guest): limit checkout calls and declare gateway callbacks | Merged | 2026-12-15 | 2026-12-16 | [PR #325](https://github.com/frappe/payments/pull/325) |
 | builder | fix(guest): declare the clone callback as not rate limited | Merged | 2026-12-15 | 2026-12-15 | [PR #1212](https://github.com/frappe/builder/pull/1212) |
 | telephony | fix(guest): declare HTTP methods on Twilio and Exotel webhooks | Merged | 2026-12-15 | 2026-12-16 | [PR #32](https://github.com/frappe/telephony/pull/32) |
@@ -23,7 +25,7 @@ My open-source contributions to public organizations.
 | central | fix(guest): mark credential-checked endpoints as not rate limited | Merged | 2026-12-15 | 2026-12-15 | [PR #1216](https://github.com/frappe/central/pull/1216) |
 | suite | fix(guest): declare rate_limit=None on guest endpoints without a fixed limit | Merged | 2026-12-11 | 2026-12-11 | [PR #1795](https://github.com/frappe/suite/pull/1795) |
 | frappe | feat(rate-limiting): accept rate_limit=None on frappe.whitelist | Merged | 2026-12-11 | 2026-12-11 | [PR #49309](https://github.com/frappe/frappe/pull/49309) |
-| frappe | feat(rate-limiting)!: require guest endpoints to declare methods and rate limit | Open | 2026-12-11 | None | [PR #49308](https://github.com/frappe/frappe/pull/49308) |
+| frappe | feat(rate-limiting)!: require guest endpoints to declare methods and rate limit | Merged | 2026-12-11 | 2026-12-23 | [PR #49308](https://github.com/frappe/frappe/pull/49308) |
 | frappe | fix(uninstall-app): uninstall an app removed from the bench, and stop caching apps.txt | Merged | 2026-12-07 | 2026-12-07 | [PR #49032](https://github.com/frappe/frappe/pull/49032) |
 | erpnext | chore(hooks): remove get_help_messages and bot_parsers | Merged | 2026-12-07 | 2026-12-07 | [PR #71089](https://github.com/frappe/erpnext/pull/71089) |
 | frappe | chore(hooks): remove otp_methods, which was never read | Merged | 2026-12-07 | 2026-12-07 | [PR #49031](https://github.com/frappe/frappe/pull/49031) |
